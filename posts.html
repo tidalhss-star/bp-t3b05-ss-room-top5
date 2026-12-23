@@ -150,10 +150,11 @@
  }
  </style>
   <style data-post-index-reader-style="true">
-div[data-post-index-navigation="true"] { display:block !important; visibility:visible !important; padding:12px 20px; text-align:right; }
-div[data-post-index-navigation="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:8px 14px; border:1px solid currentColor; border-radius:6px; color:inherit; text-decoration:none; }
+div[data-post-index-navigation="true"] { display:block !important; visibility:visible !important; position:fixed; right:16px; bottom:16px; z-index:1001; max-width:calc(100% - 32px); padding:0; text-align:right; }
+div[data-post-index-navigation="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:8px 14px; border:1px solid currentColor; border-radius:6px; background:Canvas; color:CanvasText; text-decoration:none; }
 nav.pager, nav.post-pager, nav[data-site-documents="true"] { display:flex !important; visibility:visible !important; flex-wrap:wrap; gap:12px; padding:16px 0; }
 nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:6px 10px; color:inherit; }
+:where(main, article, .content) :where(img), :where(body) > :where(img) { max-width:100%; height:auto; }
 </style>
   <meta property="og:title" content="글 목록 · 상수 룸싸롱 TOP5">
   <meta property="og:description" content="상수 룸싸롱 TOP5에 올라온 글 목록입니다.">
@@ -164,7 +165,7 @@ nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inlin
 <body>
   <div class="container">
     <header id="hero">
- <h1 class="n-nav-2j2p">상수 룸싸롱 TOP5</h1>
+ <div class="n-nav-2j2p" data-bpaas-demoted-h1="1">상수 룸싸롱 TOP5</div>
  <p>당신이 급하게 결정을 내려야 할 때, 가장 빠르고 정확한 선택을 제공합니다. 비대칭적인 레이아웃이 시선을 끌고, 정보는 직관적으로 흐릅니다.</p>
  </header>
     <main>
@@ -172,6 +173,10 @@ nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inlin
       <p>전체 11개</p>
       <nav data-site-documents="true" aria-label="사이트 문서" style="display:flex;flex-wrap:wrap;gap:12px;padding:16px 0"><a href="about.html">상수 룸싸롱 TOP5 – 상세 정보</a><a href="blog.html">상수 룸싸롱 TOP5</a></nav>
       <ul class="post-list">
+      <li class="post-item">
+        <a class="post-item__link" href="posts/review-001.html">상수에서 급히 모임을 정할 때, 임시안과 확정안을 나누기</a>
+        <p class="post-item__summary">갑작스러운 저녁 모임 주선 시 완벽한 계획을 고집하다 꼬이는 상황을 방지하는 법. 임시 후보와 확정 조건을 분리해 일행의 동의를 빠르게 얻는 노하우를 공유한다.</p>
+      </li>
       <li class="post-item">
         <a class="post-item__link" href="posts/field_note-002-1ybez8n.html">상수 룸싸롱 TOP5</a>
         <p class="post-item__summary">상수 지역에서 품격 있는 유흥 문화를 찾으시는 분들을 위해 신뢰할 수 있는 업소를 선별하는 기준을 안내해 드립니다. 상수 인근은 홍대와 합정이라는 거대 상권의 중심에 위치하여 매우 다양한 형태의 유</p>
@@ -211,10 +216,6 @@ nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inlin
       <li class="post-item">
         <a class="post-item__link" href="posts/review-001-p0h4p8.html">서울 마포구의 활기찬 거리 이용 안내</a>
         <p class="post-item__summary">상수동은 서울 마포구에 자리한 활기찬 거리로 맛집과 카페 그리고 다양한 문화 공간이 밀집해 있어 많은 사람들이 찾는 명소입니다.</p>
-      </li>
-      <li class="post-item">
-        <a class="post-item__link" href="posts/review-001.html">상수에서 급히 모임을 정할 때, 임시안과 확정안을 나누기</a>
-        <p class="post-item__summary">갑작스러운 저녁 모임 주선 시 완벽한 계획을 고집하다 꼬이는 상황을 방지하는 법. 임시 후보와 확정 조건을 분리해 일행의 동의를 빠르게 얻는 노하우를 공유한다.</p>
       </li>
       </ul>
 
